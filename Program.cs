@@ -1,4 +1,5 @@
-﻿using System.ComponentModel;
+﻿using System.Collections.Generic;
+using System.ComponentModel;
 using System.ComponentModel.DataAnnotations;
 using System.Globalization;
 
@@ -169,27 +170,58 @@ namespace G_NET_27_Advacned_03
             #endregion
 
             #region Exercise 5
-           // Queue<string> documents = new();
-           // documents.Enqueue("Report.pdf");
-           // documents.Enqueue("Invoice.pdf");
-           // documents.Enqueue("Letter.docx");
-           // documents.Enqueue("Resume.pdf");
-           // documents.Enqueue("Photo.jpg");
-           // foreach (var item in documents)
-           // {
-           //     Console.WriteLine(item);
-           // }
-           // Console.WriteLine(documents.Count);
+            // Queue<string> documents = new();
+            // documents.Enqueue("Report.pdf");
+            // documents.Enqueue("Invoice.pdf");
+            // documents.Enqueue("Letter.docx");
+            // documents.Enqueue("Resume.pdf");
+            // documents.Enqueue("Photo.jpg");
+            // foreach (var item in documents)
+            // {
+            //     Console.WriteLine(item);
+            // }
+            // Console.WriteLine(documents.Count);
 
-           // documents.Peek();
-           // Console.WriteLine($"Next : {documents.Peek()}");
+            // documents.Peek();
+            // Console.WriteLine($"Next : {documents.Peek()}");
 
-           // while (documents.Count > 0)
-           //     Console.WriteLine($"Printing: {documents.Dequeue()}");
+            // while (documents.Count > 0)
+            //     Console.WriteLine($"Printing: {documents.Dequeue()}");
 
-           //bool res = documents.TryDequeue(out string? result);
-           // Console.WriteLine($" res : {res}  &%&  result : {result}");
-            
+            //bool res = documents.TryDequeue(out string? result);
+            // Console.WriteLine($" res : {res}  &%&  result : {result}");
+
+
+            #endregion
+
+            #region Exercise 6
+            //Stack<string> browserHistory = new();
+            //browserHistory.Push("google.com");
+            //browserHistory.Push("github.com");
+            //browserHistory.Push("stackoverflow.com");
+            //browserHistory.Push("youtube.com");
+            //browserHistory.Push("claude.ai");
+
+            //browserHistory.Peek();
+            //Console.WriteLine($" Top : {browserHistory.Peek()}");
+
+            // for(int i = 0; i <= 2; i++)
+            //    Console.WriteLine(browserHistory.Pop());
+
+            //Console.WriteLine("********After back--------");
+
+            //    foreach (var site in browserHistory)
+            //{
+            //    Console.WriteLine(site);
+            //}
+
+            //    browserHistory.Pop();
+            //    browserHistory.Pop();
+
+            //bool result = browserHistory.TryPop(out string? result1);
+            //Console.WriteLine($"TryPop result : {result} && result1 : {result1}");
+
+
 
             #endregion
 
