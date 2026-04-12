@@ -1,4 +1,5 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿using System.ComponentModel;
+using System.ComponentModel.DataAnnotations;
 using System.Globalization;
 
 namespace G_NET_27_Advacned_03
@@ -165,6 +166,31 @@ namespace G_NET_27_Advacned_03
             //HashSet<int> setC = [1, 2];
             //bool result = setC.IsSubsetOf(setA);
             //Console.WriteLine(result);
+            #endregion
+
+            #region Exercise 5
+           // Queue<string> documents = new();
+           // documents.Enqueue("Report.pdf");
+           // documents.Enqueue("Invoice.pdf");
+           // documents.Enqueue("Letter.docx");
+           // documents.Enqueue("Resume.pdf");
+           // documents.Enqueue("Photo.jpg");
+           // foreach (var item in documents)
+           // {
+           //     Console.WriteLine(item);
+           // }
+           // Console.WriteLine(documents.Count);
+
+           // documents.Peek();
+           // Console.WriteLine($"Next : {documents.Peek()}");
+
+           // while (documents.Count > 0)
+           //     Console.WriteLine($"Printing: {documents.Dequeue()}");
+
+           //bool res = documents.TryDequeue(out string? result);
+           // Console.WriteLine($" res : {res}  &%&  result : {result}");
+            
+
             #endregion
 
         }
