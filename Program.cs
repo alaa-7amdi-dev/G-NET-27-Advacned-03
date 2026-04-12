@@ -1,4 +1,5 @@
-﻿using System.Globalization;
+﻿using System.ComponentModel.DataAnnotations;
+using System.Globalization;
 
 namespace G_NET_27_Advacned_03
 {
@@ -99,7 +100,7 @@ namespace G_NET_27_Advacned_03
             //    ["Mona"] = "0113244212",
             //    ["Ali"] = "0113244213",
             //    ["sara"] = "0113244214"
-           
+
             //};
 
             //employee["Omar"] = "0113244215";
@@ -128,6 +129,44 @@ namespace G_NET_27_Advacned_03
 
 
             #endregion
+
+            #region Exercise 4
+
+            //HashSet<string> uniqueName = new(StringComparer.OrdinalIgnoreCase)
+            //{
+            //    "ahmed@test.com",
+            //    "AHMED@test.com",
+            //    "sara@test.com",
+            //    "Sara@Test.Com"
+
+            //};
+
+            //Console.WriteLine(uniqueName.Count);
+            //// after using StringComparer.OrdinalIgnoreCase the count will be 2 because it will ignore the case sensitivity and consider "
+
+            //HashSet<int> setA = [1, 2, 3, 4, 5];
+            //HashSet<int> setB = [4, 5, 6, 7, 8];
+
+            //var intersection = new HashSet<int>(setA);
+            //intersection.Intersect(setB);
+
+
+            //Console.WriteLine($"[{string.Join(",", intersection)}]");//4,5
+
+            //var union = new HashSet<int>(setA);
+            //union.UnionWith(setB);
+            //Console.WriteLine($"[{string.Join(",", union)}]"); //1=>8
+
+            //var difference = new HashSet<int>(setA);
+            //difference.ExceptWith(setB);
+            //Console.WriteLine($"[{string.Join(",",difference)}]");
+            ////1,2,3
+
+            //HashSet<int> setC = [1, 2];
+            //bool result = setC.IsSubsetOf(setA);
+            //Console.WriteLine(result);
+            #endregion
+
         }
     }
 }
